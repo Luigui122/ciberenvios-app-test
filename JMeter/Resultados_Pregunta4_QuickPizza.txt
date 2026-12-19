@@ -1,0 +1,29 @@
+RESULTADOS DE PRUEBA DE RENDIMIENTO - QUICKPIZZA
+
+Servicio evaluado:
+GET https://quickpizza.grafana.com/api/quotes
+
+Herramienta: Apache JMeter 5.6.3
+
+Configuración:
+- Usuarios (Threads): 10
+- Ramp-up: 10 segundos
+- Repeticiones (Loop Count): 5
+- Peticiones esperadas: 50
+- Aserción: código de respuesta HTTP 200
+
+Resultados obtenidos en Summary Report:
+- Peticiones ejecutadas (# Samples): 50
+- Tiempo promedio (Average): 206 ms
+- Porcentaje de error (Error %): 0.0 %
+- Mediana (Median): 122 ms
+- Tiempo mínimo (Min): 101 ms
+- Tiempo máximo (Max): 1010 ms
+- Desviación estándar (Std. Dev.): 173.818 ms
+
+Conclusión:
+Se ejecutaron las 50 peticiones previstas con la configuración solicitada.
+El tiempo promedio de respuesta fue de 206 ms y el porcentaje de error
+reportado por JMeter fue de 0.0 %. Por tanto, todas las muestras fueron
+registradas como exitosas según el resultado del Summary Report y la
+aserción configurada para comprobar el código HTTP 200.
